@@ -4,12 +4,12 @@
 
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Djordje
-middle_name: 
+middle_name:
 last_name: Batic
 contact_note:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Djordje Batic is a Lead Engineer at Lloyds Banking Group, leading the guardrails team and working on AI safety for generative and agentic AI, synthetic data generation, and efficient inference. He holds a PhD in trustworthy AI from the University of Strathclyde.
-footer_text: 
+footer_text:
 keywords: # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
@@ -135,7 +135,7 @@ youtube_id: djordjebatic4510 # your youtube channel id (youtube.com/@<youtube_id
 # -----------------------------------------------------------------------------
 
 blog_name: djordjebatic # blog_name will be displayed in your blog page
-blog_description: 
+blog_description:
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
@@ -272,7 +272,8 @@ sass:
 
 jekyll-minifier:
   compress_javascript: false # set to false since we are using terser as the js minifier
-  exclude: ["robots.txt", "assets/js/search/*.js"]
+  # Sass already compresses main.css; avoid a slow duplicate CSS minification pass.
+  exclude: ["robots.txt", "assets/css/main.css", "assets/js/search/*.js"]
 
 # -----------------------------------------------------------------------------
 # Terser
