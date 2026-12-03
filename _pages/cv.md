@@ -10,7 +10,7 @@ nav_order: 5
 <div class="cv-page">
   <section class="cv-intro" aria-label="Professional profile">
     <p class="cv-kicker">Djordje Batic, PhD</p>
-    <p class="cv-intro-copy">I’m a Senior AI Scientist at Lloyds Banking Group, working on AI safety for agentic AI systems. My research spans trustworthy AI, knowledge distillation, interpretability, AI inference, and graph neural networks, with deep domain knowledge in the energy sector.</p>
+    <p class="cv-intro-copy">Lead Engineer scaling AI Safety at Lloyds Banking Group. Previously an AI researcher with expertise in knowledge distillation, AI inference, graph neural networks, and deep domain knowledge in the energy sector.</p>
     <nav class="cv-links" aria-label="CV and research links">
       <a class="cv-primary-link" href="{{ '/assets/pdf/CV_Djordje_Batic.pdf' | relative_url }}">Download CV <span aria-hidden="true">↗</span></a>
       <a href="https://www.linkedin.com/in/djordjebatic">LinkedIn <span aria-hidden="true">↗</span></a>
@@ -27,25 +27,32 @@ nav_order: 5
         <li>
           <span class="cv-period">2026–present</span>
           <div class="cv-entry">
-            <h3>Senior AI Scientist</h3>
+            <h3>Lead Engineer · AI Safety</h3>
             <p class="cv-organisation">Lloyds Banking Group</p>
-            <p>AI safety for agentic AI systems.</p>
-          </div>
-        </li>
-        <li>
-          <span class="cv-period">2025</span>
-          <div class="cv-entry">
-            <h3>Postdoctoral Researcher</h3>
-            <p class="cv-organisation">University of Strathclyde</p>
-            <p>Graph neural networks for electric vehicle charging optimisation.</p>
+            <p>Lead Engineer since October 2026; previously Senior AI &amp; Data Scientist (January–September 2026).</p>
+            <ul class="cv-achievements">
+              <li><strong>Technical Leadership:</strong> Lead the AI Safety team of 8 within the GenAI Lab and Chief Data and Analytics Office, setting technical direction for generative and agentic AI safeguards.</li>
+              <li><strong>AI Safety &amp; Guardrails:</strong> Led guardrail architecture changes spanning context caching, decision models and multi-tier safety pipelines, reducing median latency by 20%, tail latency by up to 90%, and serving costs by over 40%, while scaling risk coverage by 3x.</li>
+              <li><strong>Vendor Collaborations:</strong> Led more than 3 collaboration projects with vendors spanning startups and big tech, directing technical design, evaluation and delivery.</li>
+              <li><strong>Synthetic Data &amp; Evaluation:</strong> Led synthetic data generation for simulated environments and built reusable generation and human-in-the-loop labelling pipelines for guardrail evaluation and prompt optimisation.</li>
+              <li><strong>Agentic Safeguards and Representation-Based Safety:</strong> Led work on the Group's first agentic safeguard and developed emerging safety approaches based on model representations, including linear probes and steering vectors.</li>
+              <li><strong>Observability &amp; Sustainability Accounting:</strong> Built near-real-time monitoring of guardrail latency, concurrency, token use, caching and classifier behaviour, alongside LLM inference carbon accounting adopted for bank-wide sustainability reporting and auditing.</li>
+            </ul>
           </div>
         </li>
         <li>
           <span class="cv-period">2021–2025</span>
           <div class="cv-entry">
-            <h3>Marie Skłodowska-Curie Fellow</h3>
+            <h3>Marie Skłodowska-Curie Fellow &amp; Postdoctoral Researcher</h3>
             <p class="cv-organisation">University of Strathclyde</p>
-            <p>Trustworthy AI, knowledge distillation, interpretability, and edge AI for energy applications.</p>
+            <p>Marie Skłodowska-Curie Fellow (2021–2025); Postdoctoral Researcher (2025).</p>
+            <ul class="cv-achievements">
+              <li><strong>Explainable Knowledge Distillation for Edge AI:</strong> Developed an explainability-guided knowledge distillation method for edge deployment of energy disaggregation models, improving predictive performance by up to 22.6% at low computational overhead.</li>
+              <li><strong>Trustworthy AI Evaluation &amp; Training:</strong> Proposed a framework for evaluating trustworthiness of (X)AI systems with metrics for robustness, faithfulness, and sparsity; developed a model-agnostic training approach using attribution priors, jointly improving interpretability and predictive performance across architectures.</li>
+              <li><strong>GNNs for Spatio-Temporal Systems:</strong> Applied GNNs to optimal EV charging infrastructure placement, combining graph embeddings with greedy search for scalable planning, improving simulated charging utilization by up to 55%.</li>
+              <li><strong>Large-Scale Datasets:</strong> Created and open-sourced GridCharge, a dataset of 5M+ public EV charging sessions in Scotland with carbon intensity, occupancy, and weather data, leveraging LLMs to structure thousands of unstructured tariff documents. <a href="https://github.com/djordjebatic/GridCharge">Github ↗</a> / <a href="https://huggingface.co/datasets/djordjebatic/GridCharge">HuggingFace ↗</a></li>
+              <li><strong>Consultancy:</strong> PictureIT - built an on-device speech-to-image app generating AAC-style images for education of neurodivergent children (fine-tuned diffusion adapter), securing two rounds of government funding; Hugo Energy - led energy-flexibility profiling of 50,000+ UK smart-meter customers in partnership with University of Oxford and University of East Anglia, creating behavioral segments for demand-response programs; Flock Energy - developed an energy disaggregation training pipeline delivering usage insights to customers in Asian markets. <a href="https://github.com/djordjebatic/OpenNILM">Github ↗</a></li>
+            </ul>
           </div>
         </li>
         <li>
@@ -88,9 +95,10 @@ nav_order: 5
         <header class="cv-section-heading">
           <h2 id="cv-research-title">Research</h2>
         </header>
-        <p>My published work covers explainability-guided knowledge distillation, trustworthy AI evaluation, and graph neural networks for electric vehicle charging.</p>
+        <p>My current work covers generative and agentic AI safety, synthetic data generation, and model evaluation. My published research includes explainability-guided knowledge distillation, AI inference, trustworthy AI evaluation, and graph neural networks.</p>
         <p><a class="cv-text-link" href="https://scholar.google.com/citations?user=N7Xwzs4AAAAJ">Browse publications on Google Scholar <span aria-hidden="true">↗</span></a></p>
       </section>
     </div>
+
   </div>
 </div>

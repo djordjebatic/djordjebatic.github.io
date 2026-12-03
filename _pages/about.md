@@ -2,9 +2,10 @@
 layout: about
 title: about
 permalink: /
-seo_title: Djordje Batic | AI Safety Researcher and Senior AI Scientist
-description: Djordje Batic is a Senior AI Scientist at Lloyds Banking Group and former Marie Skłodowska-Curie Fellow researching AI safety, trustworthy AI, and efficient AI systems.
-subtitle: Senior AI Scientist @ Lloyds Banking Group | PhD | ex-Marie Curie Fellow
+seo_title: Djordje Batic | Lead Engineer and AI Safety Researcher
+description: Djordje Batic is a Lead Engineer at Lloyds Banking Group and former Marie Skłodowska-Curie Fellow working on AI safety, synthetic data generation, and efficient AI systems.
+name_suffix: PhD
+subtitle: Lead Engineer @ Lloyds Banking Group | AI/ML PhD | Responsible AI & AI Safety | AI Researcher
 
 profile:
   align: right
@@ -27,9 +28,11 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm Djordje Batic, a Senior AI Scientist with 5+ years of experience in designing AI systems. My work focuses on **(edge) AI training and evaluation**, with emphasis on diagnosing model failures, applying techniques such as knowledge distillation and attribution-based regularization to improve model behaviour **(AI Model Compression)**, designing automated evaluation frameworks to assess model performance and reliability across diverse scenarios and edge cases **(Data & Model Evaluation)**, incorporating domain knowledge into development workflows and designing interpretable training objectives to enhance model performance and reliability for real-world deployment **(Interpretability and Deployment)**.
+I'm Djordje Batic, a Lead Engineer at [Lloyds Banking Group](https://www.lloydsbankinggroup.com/), leading the AI Safety team and working on safety for generative and agentic AI systems, including synthetic data generation for simulated worlds.
 
-Currently, I am a Senior AI Scientist at [Lloyds Banking Group](https://www.lloydsbankinggroup.com/), where I work on AI safety for agentic AI systems. Prior to this, I was a Marie Skłodowska-Curie Fellow at the [University of Strathclyde](https://www.strath.ac.uk/), where I worked on developing Trustworthy AI approaches with a focus on sustainability in the energy sector. I'm also open to collaborations in these areas. If you have a project idea, want to discuss AI (Safety), or just want to connect, the best way to contact me is via my [personal email](mailto:djordjebatic@gmail.com) or [LinkedIn](https://www.linkedin.com/in/djordjebatic).
+Previously, I was a Marie Skłodowska-Curie Fellow at the [University of Strathclyde](https://www.strath.ac.uk/), where my PhD research focused on trustworthy AI for sustainable energy systems. I worked on **AI training and evaluation for edge deployment**, diagnosing model failures and using knowledge distillation and attribution-based regularisation to improve model behaviour **(AI Model Compression)**. I also designed automated evaluation frameworks to assess model performance and reliability across diverse scenarios and edge cases **(Data & Model Evaluation)**, and incorporated domain knowledge and interpretable training objectives to improve model reliability for deployment **(Interpretability and Deployment)**.
+
+I'm open to collaborations in these areas. If you have a project idea, want to discuss AI (Safety), or just want to connect, the best way to contact me is via my [personal email](mailto:djordjebatic@gmail.com) or [LinkedIn](https://www.linkedin.com/in/djordjebatic).
 
 Read my [CV online]({{ '/cv/' | relative_url }}) or [download the PDF]({{ '/assets/pdf/CV_Djordje_Batic.pdf' | relative_url }}).
 

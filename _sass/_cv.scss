@@ -184,7 +184,7 @@ div.container-pdf {
     padding: 0;
     list-style: none;
 
-    li {
+    > li {
       display: grid;
       grid-template-columns: 9rem minmax(0, 1fr);
       gap: 1.25rem;
@@ -212,6 +212,16 @@ div.container-pdf {
   .cv-education-entry p:last-child {
     margin-bottom: 0;
     line-height: 1.6;
+  }
+
+  .cv-achievements {
+    margin: 0.75rem 0 0;
+    padding-left: 1.2rem;
+    line-height: 1.6;
+
+    li + li {
+      margin-top: 0.65rem;
+    }
   }
 
   .cv-secondary section + section {
@@ -252,7 +262,7 @@ div.container-pdf {
       gap: 2.25rem;
     }
 
-    .cv-timeline li,
+    .cv-timeline > li,
     .cv-education-entry {
       grid-template-columns: minmax(0, 1fr);
       gap: 0.3rem;
